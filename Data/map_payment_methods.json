@@ -13,7 +13,7 @@
   },
   {
     "payment_method_id": 3,
-    "payment_method": "Digital Wallet",
+    "payment_method": "UPI / Digital Wallet",
     "is_card": false,
     "requires_auth": false
   },

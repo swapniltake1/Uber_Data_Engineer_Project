@@ -1,42 +1,42 @@
 [
   {
     "vehicle_type_id": 1,
-    "vehicle_type": "UberX",
-    "description": "Standard",
-    "base_rate": 2.5,
-    "per_mile": 1.75,
-    "per_minute": 0.35
+    "vehicle_type": "Uber Go",
+    "description": "Standard Hatchback",
+    "base_rate": 40.0,
+    "per_mile": 14.0,
+    "per_minute": 1.5
   },
   {
     "vehicle_type_id": 2,
     "vehicle_type": "UberXL",
-    "description": "Extra Large",
-    "base_rate": 3.5,
-    "per_mile": 2.25,
-    "per_minute": 0.45
+    "description": "Extra Large SUV",
+    "base_rate": 80.0,
+    "per_mile": 22.0,
+    "per_minute": 2.5
   },
   {
     "vehicle_type_id": 3,
-    "vehicle_type": "UberPOOL",
+    "vehicle_type": "Uber Share",
     "description": "Shared Ride",
-    "base_rate": 2.0,
-    "per_mile": 1.5,
-    "per_minute": 0.3
+    "base_rate": 30.0,
+    "per_mile": 10.0,
+    "per_minute": 1.0
   },
   {
     "vehicle_type_id": 4,
-    "vehicle_type": "Uber Comfort",
-    "description": "Comfortable",
-    "base_rate": 3.0,
-    "per_mile": 2.0,
-    "per_minute": 0.4
+    "vehicle_type": "Uber Premier",
+    "description": "Comfortable Sedan",
+    "base_rate": 60.0,
+    "per_mile": 18.0,
+    "per_minute": 2.0
   },
   {
     "vehicle_type_id": 5,
     "vehicle_type": "Uber Black",
-    "description": "Premium",
-    "base_rate": 5.0,
-    "per_mile": 3.5,
-    "per_minute": 0.6
+    "description": "Premium Luxury",
+    "base_rate": 120.0,
+    "per_mile": 30.0,
+    "per_minute": 3.5
   }
 ]

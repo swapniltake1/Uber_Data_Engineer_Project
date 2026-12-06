@@ -1,62 +1,62 @@
 [
   {
     "city_id": 1,
-    "city": "New York",
-    "state": "NY",
-    "region": "Northeast"
-  },
-  {
-    "city_id": 2,
-    "city": "Los Angelas",
-    "state": "CA",
+    "city": "Mumbai",
+    "state": "Maharashtra",
     "region": "West"
   },
   {
+    "city_id": 2,
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "region": "South"
+  },
+  {
     "city_id": 3,
-    "city": "Chicago",
-    "state": "IL",
-    "region": "Midwest"
+    "city": "New Delhi",
+    "state": "Delhi",
+    "region": "North"
   },
   {
     "city_id": 4,
-    "city": "Houston",
-    "state": "TX",
+    "city": "Hyderabad",
+    "state": "Telangana",
     "region": "South"
   },
   {
     "city_id": 5,
-    "city": "Phoenix",
-    "state": "AZ",
-    "region": "Southwest"
-  },
-  {
-    "city_id": 6,
-    "city": "Philadelphia",
-    "state": "PA",
-    "region": "Northeast"
-  },
-  {
-    "city_id": 7,
-    "city": "San Antonio",
-    "state": "TX",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
     "region": "South"
   },
   {
+    "city_id": 6,
+    "city": "Pune",
+    "state": "Maharashtra",
+    "region": "West"
+  },
+  {
+    "city_id": 7,
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "region": "East"
+  },
+  {
     "city_id": 8,
-    "city": "San Diego",
-    "state": "CA",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
     "region": "West"
   },
   {
     "city_id": 9,
-    "city": "Dallas",
-    "state": "TX",
-    "region": "South"
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "region": "North"
   },
   {
     "city_id": 10,
-    "city": "San Jose",
-    "state": "CA",
-    "region": "West"
+    "city": "Kochi",
+    "state": "Kerala",
+    "region": "South"
   }
 ]
