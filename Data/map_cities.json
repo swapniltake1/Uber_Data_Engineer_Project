@@ -3,60 +3,105 @@
     "city_id": 1,
     "city": "Mumbai",
     "state": "Maharashtra",
-    "region": "West"
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 2,
     "city": "Bengaluru",
     "state": "Karnataka",
-    "region": "South"
+    "region": "South",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 3,
     "city": "New Delhi",
     "state": "Delhi",
-    "region": "North"
+    "region": "North",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 4,
     "city": "Hyderabad",
     "state": "Telangana",
-    "region": "South"
+    "region": "South",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 5,
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "region": "South"
+    "region": "South",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 6,
     "city": "Pune",
     "state": "Maharashtra",
-    "region": "West"
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 7,
     "city": "Kolkata",
     "state": "West Bengal",
-    "region": "East"
+    "region": "East",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 8,
     "city": "Ahmedabad",
     "state": "Gujarat",
-    "region": "West"
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 9,
     "city": "Jaipur",
     "state": "Rajasthan",
-    "region": "North"
+    "region": "North",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   },
   {
     "city_id": 10,
     "city": "Kochi",
     "state": "Kerala",
-    "region": "South"
+    "region": "South",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 11,
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 12,
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 13,
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 14,
+    "city": "Solapur",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 15,
+    "city": "Thane",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-10T14:26:32.762+00:00"
   }
 ]
