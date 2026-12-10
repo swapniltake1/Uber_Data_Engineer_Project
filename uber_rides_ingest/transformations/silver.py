@@ -36,7 +36,7 @@ rides_schema = StructType([
     StructField("dropoff_longitude", DoubleType()),
     StructField("distance_miles", DoubleType()),
     StructField("duration_minutes", LongType()),
-    StructField("booking_timestamp", StringType()),
+    StructField("booking_timestamp", TimestampType()),
     StructField("pickup_timestamp", StringType()),
     StructField("dropoff_timestamp", StringType()),
     StructField("base_fare", LongType()),
@@ -52,12 +52,35 @@ rides_schema = StructType([
 
 dp.create_streaming_table("stg_rides")
 
+# Phone numbers arrive in mixed formats (+91-XXXXX-XXXXX, +91 XXXXXXXXXX, bare 10 digits).
+# Normalize passenger_phone and driver_phone to a uniform +91XXXXXXXXXX:
+# strip all non-digits, drop a leading 91 only when exactly 12 digits remain, then add +91.
+def normalize_phone(df, phone_col):
+    return df.withColumn(
+        phone_col,
+        concat(
+            lit("+91"),
+            regexp_replace(
+                regexp_replace(col(phone_col), "[^0-9]", ""),
+                "^91(?=[0-9]{10}$)",
+                "",
+            ),
+        ),
+    )
+
 #bulk or initial load
 @dp.append_flow(
     target = "stg_rides"
 )
 def rides_bulk():
     df = spark.readStream.table("map_rides")
+    df = df.withColumn("booking_timestamp", col("booking_timestamp").cast("timestamp"))
+    df = df.withColumn("pickup_timestamp", col("pickup_timestamp").cast("timestamp"))
+    df = df.withColumn("dropoff_timestamp", col("dropoff_timestamp").cast("timestamp"))
+    df = normalize_phone(df, "passenger_phone")
+    df = normalize_phone(df, "driver_phone")
+
+    
     return df
 
 
@@ -67,5 +90,11 @@ def rides_bulk():
 def rides_stream():
     df = spark.readStream.table("rides_raw")
     df_parsed = df.withColumn("parsed_rides", from_json(col("rides"), rides_schema))
-    return df_parsed.select("parsed_rides.*")
+    df_out = df_parsed.select("parsed_rides.*")
+    # match the types rides_bulk casts to, so both flows merge into one schema
+    df_out = df_out.withColumn("pickup_timestamp", col("pickup_timestamp").cast("timestamp"))
+    df_out = df_out.withColumn("dropoff_timestamp", col("dropoff_timestamp").cast("timestamp"))
+    df_out = normalize_phone(df_out, "passenger_phone")
+    df_out = normalize_phone(df_out, "driver_phone")
+    return df_out
    
