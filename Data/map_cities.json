@@ -85,7 +85,7 @@
   },
   {
     "city_id": 13,
-    "city": "Aurangabad",
+    "city": "Chhatrapati Sambhajinagar",
     "state": "Maharashtra",
     "region": "West",
     "updated_at": "2026-12-10T14:26:32.762+00:00"
@@ -103,5 +103,68 @@
     "state": "Maharashtra",
     "region": "West",
     "updated_at": "2026-12-10T14:26:32.762+00:00"
+  },
+  {
+    "city_id": 16,
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 17,
+    "city": "Amravati",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 18,
+    "city": "Nanded",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 19,
+    "city": "Jalgaon",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 20,
+    "city": "Latur",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 21,
+    "city": "Akola",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 22,
+    "city": "Sangli",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 23,
+    "city": "Satara",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
+  },
+  {
+    "city_id": 24,
+    "city": "Dhule",
+    "state": "Maharashtra",
+    "region": "West",
+    "updated_at": "2026-12-11T15:04:42.883+00:00"
   }
 ]
