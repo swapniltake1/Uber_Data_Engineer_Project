@@ -29,6 +29,11 @@ SELECT
       
       ,
       
+    
+    map_dropoff_cities.city AS dropoff_city, map_dropoff_cities.state AS dropoff_state, map_dropoff_cities.region AS dropoff_region
+      
+      ,
+      
    
     map_ride_statuses.ride_status, map_ride_statuses.is_completed
       
@@ -59,6 +64,8 @@ FROM
       
      
          LEFT JOIN uber.bronze.map_cities map_cities ON stg_rides.pickup_city_id = map_cities.city_id
+
+          LEFT JOIN uber.bronze.map_cities map_dropoff_cities ON stg_rides.dropoff_city_id = map_dropoff_cities.city_id
       
       
      
