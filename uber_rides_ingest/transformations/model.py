@@ -187,3 +187,24 @@ dp.create_auto_cdc_flow(
   track_history_except_column_list = ["booking_timestamp"],
   stored_as_scd_type = 2, 
 )
+
+
+
+
+#Fact Table
+@dp.view
+def fact_view():
+    df = spark.readStream.table("uber.silver.silver_obt")
+
+    df = df.select("ride_id", "pickup_city_id", "payment_method_id", "driver_id", "passenger_id", "vehicle_id", "booking_timestamp", "distance_miles", "duration_minutes", "base_fare", "distance_fare", "time_fare", "surge_multiplier", "subtotal", "tip_amount", "total_fare", "rating", "base_rate", "per_mile", "per_minute")
+    
+    return df
+
+dp.create_streaming_table("uber.silver.fact")
+dp.create_auto_cdc_flow(
+  target = "uber.silver.fact",
+  source = "fact_view",
+  keys = ["ride_id"],
+  sequence_by = "booking_timestamp",
+  stored_as_scd_type = 1,
+)
